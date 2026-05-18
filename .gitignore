@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment files
+.env
+*.env
+!*.env.example
+
+# Local data outputs
+data/raw/*.json
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Docker/runtime artifacts
+*.log

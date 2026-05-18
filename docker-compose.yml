@@ -1,0 +1,15 @@
+services:
+  ingestion-service:
+    build:
+      context: ./services/ingestion-service
+      dockerfile: Dockerfile
+    env_file:
+      - path: ./services/ingestion-service/.env
+        required: false
+    environment:
+      RAW_DATA_DIR: /app/data/raw
+    volumes:
+      - ./data:/app/data
+
+# This compose file starts with one service but is intentionally shaped for
+# future additions such as postgres, airflow, spark jobs, and dashboard services.
