@@ -1,0 +1,52 @@
+{
+  "__metadata": {
+    "ingestion_timestamp": "2026-05-18T23:15:58.600109+00:00",
+    "city": "New Delhi",
+    "region": "Delhi NCR",
+    "source": "weather",
+    "event_type": "current_observation"
+  },
+  "coord": {
+    "lon": 77.2311,
+    "lat": 28.6128
+  },
+  "weather": [
+    {
+      "id": 721,
+      "main": "Haze",
+      "description": "haze",
+      "icon": "50n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 31.09,
+    "feels_like": 29.74,
+    "temp_min": 31.09,
+    "temp_max": 31.09,
+    "pressure": 999,
+    "humidity": 29,
+    "sea_level": 999,
+    "grnd_level": 973
+  },
+  "visibility": 4500,
+  "wind": {
+    "speed": 2.57,
+    "deg": 250
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1779146010,
+  "sys": {
+    "type": 1,
+    "id": 9165,
+    "country": "IN",
+    "sunrise": 1779148709,
+    "sunset": 1779197810
+  },
+  "timezone": 19800,
+  "id": 1261481,
+  "name": "New Delhi",
+  "cod": 200
+}
